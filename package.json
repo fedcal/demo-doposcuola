@@ -1,5 +1,5 @@
 {
-  "name": "federico-demo-doposcuola",
+  "name": "demo-doposcuola",
   "version": "0.1.0",
   "description": "Angular 21 SSR demo template per Doposcuola — Federico Calò",
   "private": true,
@@ -7,7 +7,7 @@
   "homepage": "https://doposcuola.demo.federicocalo.dev",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fedcal/federico-demo-doposcuola.git"
+    "url": "https://github.com/fedcal/demo-doposcuola.git"
   },
   "scripts": {
     "ng": "ng",

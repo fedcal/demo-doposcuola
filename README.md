@@ -3,14 +3,14 @@
 Template **Angular 21 SSR** open-source per sito vetrina **Doposcuola** (PMI italiane).
 
 [![Demo live](https://img.shields.io/badge/demo-live-brightgreen)](https://doposcuola.demo.federicocalo.dev)
-[![Docs](https://img.shields.io/badge/docs-VitePress-blue)](https://fedcal.github.io/federico-demo-doposcuola/)
+[![Docs](https://img.shields.io/badge/docs-VitePress-blue)](https://fedcal.github.io/demo-doposcuola/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Quick start
 
 ```bash
-git clone https://github.com/fedcal/federico-demo-doposcuola.git
-cd federico-demo-doposcuola
+git clone https://github.com/fedcal/demo-doposcuola.git
+cd demo-doposcuola
 npm install
 npm start
 ```
@@ -36,7 +36,7 @@ npm run serve:ssr:doposcuola
 
 ## Documentazione completa
 
-→ https://fedcal.github.io/federico-demo-doposcuola/
+→ https://fedcal.github.io/demo-doposcuola/
 
 ## Hub demos Federico
 
