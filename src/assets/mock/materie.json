@@ -1,0 +1,104 @@
+{
+  "materie": [
+    {
+      "id": "italiano",
+      "nome": "Italiano",
+      "descrizione": "Grammatica, analisi del testo, comprensione, produzione scritta e letteratura per tutti i livelli scolastici.",
+      "icona": "📖",
+      "livelli": ["Primaria", "Medie", "Superiori"],
+      "prezzoIndividuale": 18,
+      "prezzoGruppo": 10,
+      "dsaFriendly": true
+    },
+    {
+      "id": "matematica",
+      "nome": "Matematica",
+      "descrizione": "Aritmetica, algebra, geometria, trigonometria, analisi matematica. Dal calcolo di base alle funzioni.",
+      "icona": "📐",
+      "livelli": ["Primaria", "Medie", "Superiori"],
+      "prezzoIndividuale": 20,
+      "prezzoGruppo": 10,
+      "dsaFriendly": true
+    },
+    {
+      "id": "inglese",
+      "nome": "Inglese",
+      "descrizione": "Grammatica, speaking, writing, comprensione orale e scritta. Preparazione certificazioni KET, PET, FCE.",
+      "icona": "🇬🇧",
+      "livelli": ["Primaria", "Medie", "Superiori"],
+      "prezzoIndividuale": 22,
+      "prezzoGruppo": 10,
+      "dsaFriendly": false
+    },
+    {
+      "id": "latino",
+      "nome": "Latino",
+      "descrizione": "Morfologia, sintassi, versione dal latino. Supporto per liceo classico e scientifico.",
+      "icona": "🏛️",
+      "livelli": ["Medie", "Superiori"],
+      "prezzoIndividuale": 22,
+      "prezzoGruppo": 10,
+      "dsaFriendly": false
+    },
+    {
+      "id": "greco",
+      "nome": "Greco antico",
+      "descrizione": "Morfologia greca, sintassi del periodo, versione dal greco. Specializzazione liceo classico.",
+      "icona": "Ω",
+      "livelli": ["Superiori"],
+      "prezzoIndividuale": 25,
+      "prezzoGruppo": 10,
+      "dsaFriendly": false
+    },
+    {
+      "id": "storia",
+      "nome": "Storia",
+      "descrizione": "Storia antica, medievale, moderna e contemporanea. Metodo di studio e mappe concettuali.",
+      "icona": "🏺",
+      "livelli": ["Primaria", "Medie", "Superiori"],
+      "prezzoIndividuale": 18,
+      "prezzoGruppo": 10,
+      "dsaFriendly": true
+    },
+    {
+      "id": "scienze",
+      "nome": "Scienze",
+      "descrizione": "Biologia, scienze della terra, anatomia. Preparazione verifiche e recupero debiti formativi.",
+      "icona": "🔬",
+      "livelli": ["Primaria", "Medie", "Superiori"],
+      "prezzoIndividuale": 20,
+      "prezzoGruppo": 10,
+      "dsaFriendly": true
+    },
+    {
+      "id": "fisica",
+      "nome": "Fisica",
+      "descrizione": "Meccanica, termodinamica, elettromagnetismo, ottica. Teoria ed esercizi con metodo.",
+      "icona": "⚡",
+      "livelli": ["Medie", "Superiori"],
+      "prezzoIndividuale": 22,
+      "prezzoGruppo": 10,
+      "dsaFriendly": false
+    },
+    {
+      "id": "chimica",
+      "nome": "Chimica",
+      "descrizione": "Chimica generale, organica, stechiometria, reazioni. Supporto per liceo scientifico e istituto tecnico.",
+      "icona": "⚗️",
+      "livelli": ["Medie", "Superiori"],
+      "prezzoIndividuale": 22,
+      "prezzoGruppo": 10,
+      "dsaFriendly": false
+    },
+    {
+      "id": "economia",
+      "nome": "Economia",
+      "descrizione": "Ragioneria, economia aziendale, diritto, macroeconomia. Specializzazione per istituti tecnici commerciali.",
+      "icona": "📊",
+      "livelli": ["Superiori"],
+      "prezzoIndividuale": 20,
+      "prezzoGruppo": 10,
+      "dsaFriendly": false
+    }
+  ]
+}

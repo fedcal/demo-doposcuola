@@ -1,0 +1,48 @@
+{
+  "ragioneSociale": "Centro Studi Logos S.r.l.",
+  "nomeCommerciale": "Centro Studi Logos",
+  "tagline": "Ripetizioni e doposcuola — primaria + medie + superiori",
+  "indirizzo": {
+    "via": "Via Trieste 18",
+    "citta": "Brescia",
+    "provincia": "BS",
+    "cap": "25121",
+    "regione": "Lombardia",
+    "paese": "Italia",
+    "lat": 45.5416,
+    "lng": 10.2118
+  },
+  "contatti": {
+    "telefono": "+39 030 555 1234",
+    "whatsapp": "+39 347 1234 567",
+    "email": "info@centrostudiologos.it",
+    "social": {
+      "instagram": "https://instagram.com/centrostudiologos_demo",
+      "facebook": "https://facebook.com/centrostudiologos_demo"
+    }
+  },
+  "orari": {
+    "lunedi": "14:00 – 20:00",
+    "martedi": "14:00 – 20:00",
+    "mercoledi": "14:00 – 20:00",
+    "giovedi": "14:00 – 20:00",
+    "venerdi": "14:00 – 20:00",
+    "sabato": "09:00 – 13:00",
+    "domenica": "Chiuso"
+  },
+  "servizi": {
+    "lezioniIndividuali": true,
+    "lezioniGruppo": true,
+    "doposcuola": true,
+    "supportoDSA": true,
+    "supportoADHD": true,
+    "preparazioneEsami": true,
+    "tessinaMatricolare": true,
+    "onlineDisponibile": true
+  },
+  "metaSeo": {
+    "title": "Centro Studi Logos — Ripetizioni e doposcuola Brescia",
+    "description": "Ripetizioni individuali e di gruppo per primaria, medie e superiori a Brescia. Tutor specializzati DSA/ADHD, 10 materie, prezzi €10-25/h.",
+    "keywords": ["ripetizioni brescia", "doposcuola brescia", "tutor DSA brescia", "ripetizioni matematica brescia", "centro studi brescia"]
+  }
+}

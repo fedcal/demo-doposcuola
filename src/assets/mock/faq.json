@@ -1,0 +1,36 @@
+{
+  "faq": [
+    {
+      "domanda": "Come vengono gestiti gli studenti con DSA o ADHD?",
+      "risposta": "Il Centro Studi Logos ha una pedagogista DSA/ADHD specialist dedicata (Prof.ssa Villa). Ogni studente con diagnosi riceve un piano di lavoro personalizzato (PDP interno) con strumenti compensativi adeguati: mappe concettuali, testi ingranditi, sintesi vocale, tempi aggiuntivi. Collaboriamo attivamente con le famiglie e, se autorizzati, con i docenti della scuola."
+    },
+    {
+      "domanda": "Quante persone ci sono nei gruppi di studio?",
+      "risposta": "I gruppi sono rigorosamente piccoli: massimo 4 studenti per le materie scientifiche (matematica, fisica, chimica) e massimo 5 per le materie umanistiche. Questo garantisce attenzione individuale anche durante le sessioni di gruppo, a un costo molto più accessibile rispetto alla lezione individuale (€10/h)."
+    },
+    {
+      "domanda": "Come funziona il recupero dei debiti formativi estivo?",
+      "risposta": "Offriamo pacchetti estivi intensivi di recupero debiti a luglio e agosto, con lezioni intensive 3-4 volte a settimana. I tutor preparano il programma sulle specifiche lacune emerse durante l'anno, con simulazioni delle prove di verifica. Il tasso di superamento del debito è storicamente superiore al 90%."
+    },
+    {
+      "domanda": "Aiutate nella preparazione della tesina di maturità?",
+      "risposta": "Sì, offriamo un servizio dedicato di accompagnamento alla tesina: brainstorming del tema, strutturazione dei capitoli, revisione dei testi, preparazione del colloquio orale. Le sessioni iniziano tipicamente da gennaio dell'anno di maturità. La consulenza è disponibile sia in presenza che online."
+    },
+    {
+      "domanda": "È possibile fare lezioni online?",
+      "risposta": "Assolutamente sì. Utilizziamo Zoom o Google Meet con lavagna virtuale condivisa. Le lezioni online hanno la stessa qualità di quelle in presenza. Sono particolarmente indicate per studenti fuori Brescia, in periodi di malattia, o per chi ha orari difficili da conciliare con la presenza fisica."
+    },
+    {
+      "domanda": "Quali documenti servono per iscrivere un minore?",
+      "risposta": "Per l'iscrizione di un minore sono necessari: documento d'identità del genitore o tutore, codice fiscale del minore, eventuale documentazione DSA/ADHD (diagnosi clinica) se applicabile. Il modulo di iscrizione include una doppia firma di consenso: una per il trattamento dati del minore (GDPR art. 8) e una per il programma didattico. Entrambi i genitori devono firmare se in esercizio della responsabilità genitoriale congiunta."
+    },
+    {
+      "domanda": "Come si svolgono le prime lezioni di prova?",
+      "risposta": "Offriamo una lezione di prova gratuita di 45 minuti per valutare il livello dello studente e concordare con la famiglia gli obiettivi. Durante questa sessione il tutor esegue una breve analisi delle competenze e definisce un piano di lavoro personalizzato con frequenza consigliata e obiettivi a breve e medio termine."
+    },
+    {
+      "domanda": "Quali sono i metodi di pagamento accettati?",
+      "risposta": "Accettiamo bonifico bancario mensile, pagamento in contanti in sede, carta di credito/debito e Satispay. Emettiamo fattura per tutte le prestazioni. Le spese per ripetizioni scolastiche per minori sono detraibili al 19% (oneri deducibili IRPEF) — consulta il tuo commercialista per i dettagli."
+    }
+  ]
+}

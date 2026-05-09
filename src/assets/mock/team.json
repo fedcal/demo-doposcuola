@@ -1,0 +1,124 @@
+{
+  "team": [
+    {
+      "id": 1,
+      "nome": "Prof.ssa Martina Colombo",
+      "ruolo": "Direttrice Didattica",
+      "bio": "Laurea magistrale in Lettere Classiche all'Università di Pavia. 14 anni di esperienza nell'insegnamento e nella didattica speciale. Responsabile dell'adattamento curricolare per studenti con DSA.",
+      "anniEsperienza": 14,
+      "materie": ["Italiano", "Latino", "Greco"],
+      "specializzazioni": ["DSA", "ADHD", "BES"],
+      "certificazioni": ["Abilitazione A013", "Specializzazione sostegno"]
+    },
+    {
+      "id": 2,
+      "nome": "Prof. Andrea Ferretti",
+      "ruolo": "Tutor Matematica e Fisica",
+      "bio": "Laurea in Ingegneria Meccanica al Politecnico di Milano. Appassionato di didattica laboratoriale, trasforma i problemi astratti in situazioni concrete e comprensibili.",
+      "anniEsperienza": 9,
+      "materie": ["Matematica", "Fisica"],
+      "specializzazioni": ["Recupero debiti", "Esame di Stato"],
+      "certificazioni": ["Abilitazione A047", "Master Didattica STEM"]
+    },
+    {
+      "id": 3,
+      "nome": "Prof.ssa Giulia Moretti",
+      "ruolo": "Tutor Lingue Straniere",
+      "bio": "Madrelingua inglese, laurea in Lingue e Letterature Straniere a Bologna. Certificatrice Cambridge CELTA. Specializzata nella preparazione agli esami di certificazione linguistica.",
+      "anniEsperienza": 11,
+      "materie": ["Inglese"],
+      "specializzazioni": ["Cambridge KET/PET/FCE", "IELTS", "DSA lingue"],
+      "certificazioni": ["Cambridge CELTA", "Abilitazione A346"]
+    },
+    {
+      "id": 4,
+      "nome": "Prof. Luca Bianchi",
+      "ruolo": "Tutor Scienze e Chimica",
+      "bio": "Dottorato in Chimica Organica all'Università di Brescia. Ricercatore universitario part-time, porta in aula il rigore scientifico con un linguaggio accessibile a ogni età.",
+      "anniEsperienza": 7,
+      "materie": ["Scienze", "Chimica"],
+      "specializzazioni": ["Liceo scientifico", "Istituto tecnico"],
+      "certificazioni": ["Dottorato di Ricerca CHIM/06", "Abilitazione A050"]
+    },
+    {
+      "id": 5,
+      "nome": "Prof.ssa Sara Negri",
+      "ruolo": "Tutor Area Umanistica",
+      "bio": "Laurea in Storia e Filosofia con lode. Esperta in metodologie di studio efficace e nella redazione della tesina di maturità. Segue studenti di liceo classico e scientifico.",
+      "anniEsperienza": 8,
+      "materie": ["Storia", "Italiano"],
+      "specializzazioni": ["Metodologia studio", "Tesina maturità", "ADHD"],
+      "certificazioni": ["Abilitazione A019", "Certificazione Mindfulness Education"]
+    },
+    {
+      "id": 6,
+      "nome": "Prof. Marco Zanetti",
+      "ruolo": "Tutor Matematica Primaria e Medie",
+      "bio": "Laurea in Matematica e specializzazione in didattica per la scuola primaria e secondaria di primo grado. Approccio ludico e manipolativo per i più piccoli.",
+      "anniEsperienza": 6,
+      "materie": ["Matematica", "Scienze"],
+      "specializzazioni": ["Primaria", "DSA dyscalculia", "Giochi matematici"],
+      "certificazioni": ["Abilitazione A028", "Corso Dislessia AID"]
+    },
+    {
+      "id": 7,
+      "nome": "Prof.ssa Elena Rossi",
+      "ruolo": "Tutor Latino e Italiano",
+      "bio": "Docente di ruolo al liceo classico Arnaldo di Brescia. Collabora con il centro per il recupero estivo e la preparazione ai test d'ingresso universitari di area umanistica.",
+      "anniEsperienza": 16,
+      "materie": ["Latino", "Italiano"],
+      "specializzazioni": ["Liceo classico", "Test ingresso universitari"],
+      "certificazioni": ["Abilitazione A013", "30 anni anzianità docenza"]
+    },
+    {
+      "id": 8,
+      "nome": "Prof. Davide Conti",
+      "ruolo": "Tutor Economia e Diritto",
+      "bio": "Laurea in Economia e Commercio e master in Diritto Tributario. Specializzato in istituti tecnici commerciali, ragioneria e preparazione all'esame di Stato per periti commerciali.",
+      "anniEsperienza": 10,
+      "materie": ["Economia"],
+      "specializzazioni": ["ITEC/ITES", "Ragioneria", "Esame di Stato commerciale"],
+      "certificazioni": ["Abilitazione A017", "Dottore Commercialista praticante"]
+    },
+    {
+      "id": 9,
+      "nome": "Prof.ssa Francesca Villa",
+      "ruolo": "Tutor DSA/ADHD Specialist",
+      "bio": "Psicologa e pedagogista specializzata in disturbi dell'apprendimento. Referente DSA del centro, coordina l'adattamento dei materiali e la comunicazione con le famiglie e le scuole.",
+      "anniEsperienza": 12,
+      "materie": ["Italiano", "Matematica"],
+      "specializzazioni": ["DSA", "ADHD", "Valutazione cognitiva", "PEP/PDP"],
+      "certificazioni": ["Laurea Psicologia CL", "Specializzazione Psicopedagogia DSA", "Iscrizione Albo Psicologi Lombardia"]
+    },
+    {
+      "id": 10,
+      "nome": "Prof. Stefano Guerini",
+      "ruolo": "Tutor Fisica e Matematica Avanzata",
+      "bio": "Laurea magistrale in Fisica Teorica con pubblicazioni in astrofisica. Specializzato nella preparazione alle olimpiadi di matematica e fisica e ai test di ingresso a medicina e ingegneria.",
+      "anniEsperienza": 5,
+      "materie": ["Fisica", "Matematica"],
+      "specializzazioni": ["Olimpiadi matematica/fisica", "Test TOLC", "Calcolo avanzato"],
+      "certificazioni": ["Laurea Magistrale FIS/02", "Abilitazione A047"]
+    },
+    {
+      "id": 11,
+      "nome": "Prof.ssa Chiara Lombardi",
+      "ruolo": "Tutor Inglese Junior",
+      "bio": "Laurea in Mediazione Linguistica con anno di studio a Londra. Specializzata nell'insegnamento dell'inglese a bambini di primaria e ragazzi di prima e seconda media.",
+      "anniEsperienza": 4,
+      "materie": ["Inglese"],
+      "specializzazioni": ["Primaria", "Young Learners Cambridge", "Phonics"],
+      "certificazioni": ["Cambridge TKT Young Learners", "Abilitazione A346"]
+    },
+    {
+      "id": 12,
+      "nome": "Prof. Roberto Pezzotti",
+      "ruolo": "Tutor Storia e Filosofia",
+      "bio": "Laurea in Filosofia e abilitazione all'insegnamento. Conduce attività di recupero e approfondimento per studenti di liceo, con particolare attenzione al pensiero critico e all'argomentazione scritta.",
+      "anniEsperienza": 8,
+      "materie": ["Storia"],
+      "specializzazioni": ["Liceo scientifico/classico", "Filosofia", "Saggio breve"],
+      "certificazioni": ["Abilitazione A019/A048", "Master Filosofia per bambini"]
+    }
+  ]
+}
